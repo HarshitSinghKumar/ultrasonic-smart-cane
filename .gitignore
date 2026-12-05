@@ -1,0 +1,20 @@
+# Saved Wokwi browser webpage dump (source extracted to src/ultrasonic_smart_cane/)
+blind stick - Wokwi ESP32, STM32, Arduino Simulator.html
+blind stick - Wokwi ESP32, STM32, Arduino Simulator_files/
+
+# Large local simulation recording (>100 MB GitHub file limit)
+Online_simulation.mp4
+
+# Arduino IDE build artifacts
+*.elf
+*.hex
+*.bin
+build/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
